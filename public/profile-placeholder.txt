@@ -1,0 +1,12 @@
+To add your profile photo:
+1. Save your profile image as 'profile.jpg' in the /Users/mizan/portfolio/public folder
+2. The image will automatically appear in the hero section
+3. Recommended size: 400x400 pixels or larger (square ratio)
+
+You can download your profile picture from:
+- LinkedIn profile
+- GitHub: https://github.com/mizaurrahman
+- Or use the photo you provided
+
+The portfolio is already configured to display it!
+
