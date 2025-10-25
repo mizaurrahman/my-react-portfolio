@@ -73,7 +73,7 @@ const Contact = () => {
             </div>
 
             <div className="contact-social">
-              <a href="https://linkedin.com/in/mizanurrahman" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.linkedin.com/in/md-mizanur-rahman-26496b205" target="_blank" rel="noopener noreferrer">
                 <FaLinkedin />
               </a>
               <a href="https://github.com/mizaurrahman" target="_blank" rel="noopener noreferrer">
